@@ -1,5 +1,3 @@
-
-
 * {
     padding: 0;
     margin: 0;
@@ -9,7 +7,14 @@
 .header {
     min-height: 100vh;
     width: 100%;
-    background-image: url("PYQ Classroom Study Scene.png");
+
+    background-image:
+        linear-gradient(
+            rgba(0, 15, 35, 0.35),
+            rgba(0, 15, 35, 0.55)
+        ),
+        url("PYQ Classroom Study Scene.png");
+
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -17,59 +22,127 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 15px;
+
+    padding: 20px;
 }
 
 #first {
-    height: 630px;
     width: 500px;
     max-width: 100%;
-    border-radius: 5px;
-    background-color: rgb(66, 129, 95);
-    border: 2px groove;
+    min-height: 630px;
+
+    border-radius: 18px;
+
+    background: rgba(66, 129, 95, 0.85);
+
+    border: 2px solid rgba(255, 255, 255, 0.5);
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.35),
+        0 0 20px rgba(100, 255, 180, 0.2);
 
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-self: center;
+
+    padding: 15px;
 }
 
 .first01 {
-    height: 200px;
     width: 100%;
+    height: 200px;
+
     flex-shrink: 0;
-    border-radius: 10px;
+
+    border-radius: 12px;
 
     background-image: url("Glossy PYQ Exam Logo.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+
+    margin-bottom: 15px;
 }
 
-a,button {
-    width: 80%;
-    height: 50px;
+/* Buttons and Links */
 
-    border: none;
-    border-radius: 10px;
-    color: rgb(3, 22, 22);
+#first a,
+#first button {
+    width: 85%;
+    min-height: 50px;
+
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 12px;
+
+    color: #06251b;
+
+    background: linear-gradient(
+        120deg,
+        #b6ffce,
+        #54d99a
+    );
+
     font-size: 17px;
     font-weight: bold;
 
-    margin-top: auto;
-    margin-bottom: 20px;
-    margin-left: 20px;
+    margin: 12px 0;
+
     cursor: pointer;
+
+    text-decoration: none;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: all 0.3s ease;
 }
 
-/* Mobile Responsive */
+/* Hover Effect */
+
+#first a:hover,
+#first button:hover {
+    transform: translateY(-4px);
+
+    background: linear-gradient(
+        120deg,
+        #ffffff,
+        #8affc0
+    );
+
+    box-shadow: 0 5px 18px rgba(0,255,150,0.4);
+}
+
+/* Click Effect */
+
+#first a:active,
+#first button:active {
+    transform: scale(0.97);
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+
+    #first {
+        width: 450px;
+        min-height: 600px;
+    }
+
+}
+
+/* Mobile */
 
 @media (max-width: 600px) {
 
+    .header {
+        padding: 15px;
+    }
+
     #first {
         width: 100%;
-        height: 80vh;
-        min-height: 450px;
+        min-height: 550px;
+        padding: 12px;
     }
 
     .first01 {
@@ -77,11 +150,14 @@ a,button {
         aspect-ratio: 2.5 / 1;
     }
 
-    button {
-        width: 85%;
-        height: 45px;
+    #first a,
+    #first button {
+        width: 90%;
+        min-height: 45px;
         font-size: 15px;
+        margin: 10px 0;
     }
+
 }
 
 /* Small Mobile */
@@ -89,12 +165,14 @@ a,button {
 @media (max-width: 360px) {
 
     #first {
-        height: 75vh;
-        min-height: 400px;
+        min-height: 500px;
+        padding: 10px;
     }
 
-    button {
-        width: 90%;
+    #first a,
+    #first button {
+        width: 95%;
         font-size: 14px;
     }
+
 }
