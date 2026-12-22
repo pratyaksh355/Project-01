@@ -1,0 +1,73 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#first {
+    height: 630px;
+    width: 500px;
+    max-width: 100%;
+    border-radius: 5px;
+    background-color: rgb(105, 217, 221);
+    background-image: url(Glowing\ Neon\ Glass\ UI\ Panel.png);
+    background-size:1000px;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 2px groove;
+
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    justify-self: center;
+}
+a,button {
+    width: 90%;
+    height: 50px;
+
+    border: none;
+    border-radius: 10px;
+    color: rgb(3, 22, 22);
+    font-size: 17px;
+    font-weight: bold;
+
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    cursor: pointer;
+}
+.bg{
+    background-image: url(Futuristic\ Blue\ Engineering\ Campus\ Background.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/* Tablet */
+@media (max-width: 768px) {
+    #first {
+        width: 450px;
+        min-height: 600px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .bg {
+        padding: 15px;
+    }
+
+    #first {
+        width: 100%;
+        min-height: 550px;
+    }
+
+    #first a {
+        width: 90%;
+        margin: 15px 0;
+    }
+
+    #first button {
+        height: 45px;
+        font-size: 15px;
+    }
+}
+
