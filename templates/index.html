@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PYQ - Previous Year Questions</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>📚 PYQ</h2>
+            <p>Study Smart • Score High</p>
+        </div>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#branches">Branches</a>
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#branches" class="nav-btn">Explore PYQs →</a>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="tag">🏆 PREVIOUS YEAR QUESTIONS</span>
+
+            <h1>
+                Your Exam Success
+                <span>Starts Here!</span>
+            </h1>
+
+            <p>
+                Get all Branch-wise Previous Year Questions
+                and prepare smarter for your exams.
+            </p>
+
+            <a href="#branches" class="hero-btn">
+                🚀 Explore PYQs →
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="{{ url_for('static', filename='images/Glossy PYQ Exam Logo.webp') }}"
+                 alt="PYQ Logo">
+        </div>
+
+    </section>
+
+
+    <!-- BRANCH SECTION -->
+
+    <section class="branches" id="branches">
+
+        <div class="section-heading">
+
+            <span>OUR DEPARTMENTS</span>
+
+            <h2>Select Your Branch</h2>
+
+            <p>Choose your engineering branch to access PYQs.</p>
+
+        </div>
+
+
+        <div class="branch-container">
+
+            <a href="/sem.html" class="branch-card">
+                <div class="branch-icon">💻</div>
+                <h3>CSE</h3>
+                <p>Computer Science Engineering</p>
+                <span>Explore →</span>
+            </a>
+
+
+            <a href="/sem.html" class="branch-card">
+                <div class="branch-icon">⚡</div>
+                <h3>ECE</h3>
+                <p>Electronics Engineering</p>
+                <span>Coming Soon</span>
+            </a>
+
+
+            <a href="/sem.html" class="branch-card">
+                <div class="branch-icon">🔌</div>
+                <h3>EE</h3>
+                <p>Electrical Engineering</p>
+                <span>Explore →</span>
+            </a>
+
+
+            <a href="/sem.html" class="branch-card">
+                <div class="branch-icon">🏗️</div>
+                <h3>CE</h3>
+                <p>Civil Engineering</p>
+                <span>Explore →</span>
+            </a>
+
+
+            <a href="/sem.html" class="branch-card">
+                <div class="branch-icon">⚙️</div>
+                <h3>MECH</h3>
+                <p>Mechanical Engineering</p>
+                <span>Explore →</span>
+            </a>
+
+
+            <a href="/sem.html" class="branch-card">
+                <div class="branch-icon">🤖</div>
+                <h3>MCT</h3>
+                <p>Mechatronics Engineering</p>
+                <span>Explore →</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about" id="about">
+
+        <div class="about-content">
+
+            <span>WHY CHOOSE PYQ?</span>
+
+            <h2>Prepare Better. Perform Better.</h2>
+
+            <p>
+                PYQ is designed to make exam preparation
+                easier by providing previous year questions
+                branch-wise in one place.
+            </p>
+
+            <div class="about-points">
+
+                <p>✔ All Branch PYQs in One Place</p>
+                <p>✔ Easy and Fast Access</p>
+                <p>✔ Mobile Friendly Design</p>
+                <p>✔ Simple Student-Friendly Interface</p>
+                <p>✔ Free Access to Available Resources</p>
+
+            </div>
+
+        </div>
+
+        <div class="about-image">
+
+            <img src="{{ url_for('static', filename='images/Glossy PYQ Exam Logo.webp') }}"
+                 alt="Study and Exam Preparation">
+
+        </div>
+
+    </section>
+
+
+    <!-- STATISTICS -->
+
+    <section class="statistics">
+
+        <div class="stat-card">
+            <h2>6+</h2>
+            <p>Engineering Branches</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>PYQs</h2>
+            <p>Previous Year Questions</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>Free</h2>
+            <p>Available Resources</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>24/7</h2>
+            <p>Website Access</p>
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES -->
+
+    <section class="features" id="features">
+
+        <div class="section-heading">
+
+            <span>OUR FEATURES</span>
+
+            <h2>Everything You Need to Prepare</h2>
+
+            <p>A simple platform for smarter exam preparation.</p>
+
+        </div>
+
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <h3>📚 Branch-wise PYQs</h3>
+                <p>Find previous year questions according to your engineering branch.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>📱 Easy Access</h3>
+                <p>Access your study resources through desktop or mobile.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>⚡ Simple Navigation</h3>
+                <p>Find your required subjects and resources easily.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- STUDENT REVIEWS -->
+
+    <section class="reviews">
+
+        <div class="section-heading">
+
+            <span>STUDENT EXPERIENCE</span>
+
+            <h2>What Students Say</h2>
+
+            <p>A better way to organize exam preparation.</p>
+
+        </div>
+
+
+        <div class="review-container">
+
+            <div class="review-card">
+                <h3>Student Feedback</h3>
+                <p>"A simple platform to find previous year questions."</p>
+            </div>
+
+            <div class="review-card">
+                <h3>Student Feedback</h3>
+                <p>"Branch-wise organization makes finding resources easier."</p>
+            </div>
+
+            <div class="review-card">
+                <h3>Student Feedback</h3>
+                <p>"A useful concept for engineering students."</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CALL TO ACTION -->
+
+    <section class="cta">
+
+        <h2>Ready to Prepare Smarter?</h2>
+
+        <p>Explore your branch and start your exam preparation.</p>
+
+        <a href="#branches">Explore PYQs →</a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer id="contact">
+
+        <div class="footer-content">
+
+            <div>
+                <h2>📚 PYQ</h2>
+                <p>Study Smart • Score High</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="/">Home</a>
+                <a href="#branches">Branches</a>
+                <a href="#about">About</a>
+                <a href="#features">Features</a>
+            </div>
+
+            <div>
+                <h3>Our Platform</h3>
+                <p>Previous Year Questions</p>
+                <p>Engineering Branches</p>
+                <p>Study Resources</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 PYQ. All Rights Reserved.</p>
+            <p>Made for Students ❤️</p>
+        </div>
+
+    </footer>
+
+
+</body>
+</html>

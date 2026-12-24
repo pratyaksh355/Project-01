@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PYQ - Select Semester</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/sem.css') }}">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="/" class="logo">
+            <h2>PYQ<span>.</span></h2>
+            <p>Study Smart • Score High</p>
+        </a>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#semesters">Semesters</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="tag">📚 SEMESTER WISE PYQs</span>
+
+            <h1>
+                Choose Your
+                <span>Semester</span>
+            </h1>
+
+            <p>
+                Access previous year question papers semester-wise.
+                Select your semester and start preparing for your
+                engineering examinations.
+            </p>
+
+            <a href="#semesters" class="hero-btn">
+                Explore Semesters ↓
+            </a>
+
+        </div>
+
+        <div class="hero-visual">
+
+            <div class="book-icon">📖</div>
+            <h2>8</h2>
+            <h3>SEMESTERS</h3>
+
+            <p>One Platform for Your Preparation</p>
+
+            <div class="visual-line"></div>
+
+            <span>LEARN • PRACTICE • SUCCEED</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- SEMESTER SECTION -->
+    <section class="semesters" id="semesters">
+
+        <div class="section-heading">
+
+            <span>YOUR ACADEMIC JOURNEY</span>
+
+            <h2>Select Your Semester</h2>
+
+            <p>
+                Choose your current semester to explore available
+                previous year question papers.
+            </p>
+
+        </div>
+
+        <div class="semester-container">
+
+            <!-- SEMESTER 1 -->
+            <a href="{{ url_for('year01') }}" class="semester-card">
+
+                <div class="semester-icon">📘</div>
+                <span class="number">01</span>
+
+                <h3>1st Semester</h3>
+                <p>First Year • Semester 1</p>
+
+                <div class="card-bottom">
+                    <span>Explore Papers</span>
+                    <span class="arrow">→</span>
+                </div>
+
+            </a>
+
+
+            <!-- SEMESTER 2 -->
+            <a href="#" class="semester-card">
+
+                <div class="semester-icon">📗</div>
+                <span class="number">02</span>
+
+                <h3>2nd Semester</h3>
+                <p>First Year • Semester 2</p>
+
+                <div class="card-bottom">
+                    <span>Explore Papers</span>
+                    <span class="arrow">→</span>
+                </div>
+
+            </a>
+
+
+            <!-- SEMESTER 3 -->
+            <a href="#" class="semester-card">
+
+                <div class="semester-icon">📙</div>
+                <span class="number">03</span>
+
+                <h3>3rd Semester</h3>
+                <p>Second Year • Semester 3</p>
+
+                <div class="card-bottom">
+                    <span>Explore Papers</span>
+                    <span class="arrow">→</span>
+                </div>
+
+            </a>
+
+
+            <!-- SEMESTER 4 -->
+            <a href="#" class="semester-card">
+
+                <div class="semester-icon">📕</div>
+                <span class="number">04</span>
+
+                <h3>4th Semester</h3>
+                <p>Second Year • Semester 4</p>
+
+                <div class="card-bottom">
+                    <span>Explore Papers</span>
+                    <span class="arrow">→</span>
+                </div>
+
+            </a>
+
+
+            <!-- SEMESTER 5 -->
+            <a href="#" class="semester-card">
+
+                <div class="semester-icon">📘</div>
+                <span class="number">05</span>
+
+                <h3>5th Semester</h3>
+                <p>Third Year • Semester 5</p>
+
+                <div class="card-bottom">
+                    <span>Explore Papers</span>
+                    <span class="arrow">→</span>
+                </div>
+
+            </a>
+
+
+            <!-- SEMESTER 6 -->
+            <a href="#" class="semester-card">
+
+                <div class="semester-icon">📗</div>
+                <span class="number">06</span>
+
+                <h3>6th Semester</h3>
+                <p>Third Year • Semester 6</p>
+
+                <div class="card-bottom">
+                    <span>Explore Papers</span>
+                    <span class="arrow">→</span>
+                </div>
+
+            </a>
+
+
+            <!-- SEMESTER 7 -->
+            <a href="#" class="semester-card">
+
+                <div class="semester-icon">📙</div>
+                <span class="number">07</span>
+
+                <h3>7th Semester</h3>
+                <p>Fourth Year • Semester 7</p>
+
+                <div class="card-bottom">
+                    <span>Explore Papers</span>
+                    <span class="arrow">→</span>
+                </div>
+
+            </a>
+
+
+            <!-- SEMESTER 8 -->
+            <a href="#" class="semester-card">
+
+                <div class="semester-icon">📕</div>
+                <span class="number">08</span>
+
+                <h3>8th Semester</h3>
+                <p>Fourth Year • Semester 8</p>
+
+                <div class="card-bottom">
+                    <span>Explore Papers</span>
+                    <span class="arrow">→</span>
+                </div>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- INFORMATION SECTION -->
+    <section class="info">
+
+        <div class="info-box">
+
+            <div class="info-icon">🎯</div>
+
+            <h2>Prepare for Your Exams Smartly</h2>
+
+            <p>
+                Previous year question papers help you understand
+                exam patterns, important topics and question formats.
+                Choose your semester and begin your preparation.
+            </p>
+
+            <a href="#semesters">Choose Semester →</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-main">
+
+            <div class="footer-logo">
+                <h2>PYQ<span>.</span></h2>
+                <p>Study Smart • Score High</p>
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="/">Home</a>
+                <a href="#semesters">Semesters</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Our Platform</h3>
+
+                <p>Previous Year Questions</p>
+                <p>Semester Wise Papers</p>
+                <p>Engineering Resources</p>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 PYQ. All Rights Reserved. | Made for Students ❤️
+        </div>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PYQ - Subjects</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/branch.css') }}">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <a href="/" class="logo">
+            <h2>PYQ<span>.</span></h2>
+            <p>Study Smart • Score High</p>
+        </a>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/sem.html">Semesters</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="tag">📚 BTECH • 1ST SEMESTER • 2025</span>
+
+            <h1>
+                Select Your
+                <span>Subject</span>
+            </h1>
+
+            <p>
+                Choose your subject and access previous year
+                question papers. Practice regularly and prepare
+                confidently for your examinations.
+            </p>
+
+            <a href="#subjects" class="hero-btn">
+                Explore Subjects ↓
+            </a>
+
+        </div>
+
+
+        <div class="hero-visual">
+
+            <div class="book-icon">📚</div>
+
+            <h2>05</h2>
+
+            <h3>SUBJECTS</h3>
+
+            <p>Question Papers Available</p>
+
+            <div class="visual-line"></div>
+
+            <span>LEARN • PRACTICE • SUCCEED</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- SUBJECT SECTION -->
+
+    <section class="years" id="subjects">
+
+        <div class="section-heading">
+
+            <span>YOUR STUDY MATERIAL</span>
+
+            <h2>Choose Your Subject</h2>
+
+            <p>
+                Select a subject to open its question paper PDF.
+            </p>
+
+        </div>
+
+
+        <div class="year-container">
+
+
+            <!-- MATH -->
+
+            <a href="{{ url_for('static', filename='pdf/math 1sem 2025.pdf') }}"
+               target="_blank"
+               class="year-card">
+
+                <div class="year-icon">📐</div>
+
+                <span class="number">01</span>
+
+                <h3>MATHEMATICS</h3>
+
+                <p>Engineering Mathematics</p>
+
+                <div class="card-bottom">
+                    <span>Open Question Paper</span>
+                    <span class="arrow">→</span>
+                </div>
+
+            </a>
+
+
+            <!-- PPS -->
+
+            <a href="{{ url_for('static', filename='pdf/PPS001.pdf') }}"
+               target="_blank"
+               class="year-card">
+
+                <div class="year-icon">💻</div>
+
+                <span class="number">02</span>
+
+                <h3>PPS</h3>
+
+                <p>Programming for Problem Solving</p>
+
+                <div class="card-bottom">
+                    <span>Open Question Paper</span>
+                    <span class="arrow">→</span>
+                </div>
+
+            </a>
+
+
+            <!-- IT WORKSHOP -->
+
+            <a href="{{ url_for('static', filename='pdf/IT WORKSHOP.pdf') }}"
+               target="_blank"
+               class="year-card">
+
+                <div class="year-icon">🛠️</div>
+
+                <span class="number">03</span>
+
+                <h3>IT WORKSHOP</h3>
+
+                <p>Information Technology Workshop</p>
+
+                <div class="card-bottom">
+                    <span>Open Question Paper</span>
+                    <span class="arrow">→</span>
+                </div>
+
+            </a>
+
+
+            <!-- BEE -->
+
+            <a href="{{ url_for('static', filename='pdf/BEE.pdf') }}"
+               target="_blank"
+               class="year-card">
+
+                <div class="year-icon">⚡</div>
+
+                <span class="number">04</span>
+
+                <h3>BEE</h3>
+
+                <p>Basic Electrical Engineering</p>
+
+                <div class="card-bottom">
+                    <span>Open Question Paper</span>
+                    <span class="arrow">→</span>
+                </div>
+
+            </a>
+
+
+            <!-- PHYSICS -->
+
+            <a href="{{ url_for('static', filename='pdf/btech-1-sem-engineering-physics-100110-2024.pdf') }}"
+               target="_blank"
+               class="year-card">
+
+                <div class="year-icon">🔬</div>
+
+                <span class="number">05</span>
+
+                <h3>PHYSICS</h3>
+
+                <p>Engineering Physics</p>
+
+                <div class="card-bottom">
+                    <span>Open Question Paper</span>
+                    <span class="arrow">→</span>
+                </div>
+
+            </a>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-main">
+
+            <div class="footer-logo">
+
+                <h2>PYQ<span>.</span></h2>
+
+                <p>Study Smart • Score High</p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="/">Home</a>
+                <a href="/sem.html">Semesters</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Our Platform</h3>
+
+                <p>Previous Year Questions</p>
+                <p>Subject Wise Papers</p>
+                <p>Engineering Resources</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 PYQ. All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
+```

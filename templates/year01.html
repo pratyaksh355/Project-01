@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PYQ - Select Year</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/branch.css') }}">
+</head>
+<body>
+    <header class="navbar">
+        <a href="/" class="logo"><h2>PYQ<span>.</span></h2><p>Study Smart • Score High</p></a>
+        <nav><a href="/">Home</a><a href="/sem.html">Semesters</a></nav>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <span class="tag">📚 FIRST SEMESTER • CSE</span>
+            <h1>Choose Your <span>Exam Year</span></h1>
+            <p>Select an examination year to access previous year question papers and prepare smarter for your exams.</p>
+            <a href="#years" class="hero-btn">Explore Years ↓</a>
+        </div>
+        <div class="hero-visual"><div class="book-icon">📖</div><h2>06</h2><h3>YEARS</h3><p>Previous Year Question Papers</p><div class="visual-line"></div><span>LEARN • PRACTICE • SUCCEED</span></div>
+    </section>
+    <section class="years" id="years">
+        <div class="section-heading"><span>YOUR EXAMINATION HISTORY</span><h2>Select Examination Year</h2><p>Choose the year for which you want to access question papers.</p></div>
+        <div class="year-container">
+            <a href="{{ url_for('subjects') }}" class="year-card"><div class="year-icon">📘</div><span class="number">01</span><h3>YEAR: 2025</h3><p>Latest Question Papers</p><div class="card-bottom"><span>Explore Papers</span><span class="arrow">→</span></div></a>
+            <a href="#" class="year-card"><div class="year-icon">📗</div><span class="number">02</span><h3>YEAR: 2024</h3><p>Previous Examination</p><div class="card-bottom"><span>Coming Soon</span><span class="arrow">→</span></div></a>
+            <a href="#" class="year-card"><div class="year-icon">📙</div><span class="number">03</span><h3>YEAR: 2023</h3><p>Previous Examination</p><div class="card-bottom"><span>Coming Soon</span><span class="arrow">→</span></div></a>
+            <a href="#" class="year-card"><div class="year-icon">📕</div><span class="number">04</span><h3>YEAR: 2022</h3><p>Previous Examination</p><div class="card-bottom"><span>Coming Soon</span><span class="arrow">→</span></div></a>
+            <a href="#" class="year-card"><div class="year-icon">📘</div><span class="number">05</span><h3>YEAR: 2021</h3><p>Previous Examination</p><div class="card-bottom"><span>Coming Soon</span><span class="arrow">→</span></div></a>
+            <a href="#" class="year-card"><div class="year-icon">📗</div><span class="number">06</span><h3>YEAR: 2020</h3><p>Previous Examination</p><div class="card-bottom"><span>Coming Soon</span><span class="arrow">→</span></div></a>
+        </div>
+    </section>
+    <footer><div class="footer-main"><div class="footer-logo"><h2>PYQ<span>.</span></h2><p>Study Smart • Score High</p></div><div class="footer-links"><h3>Quick Links</h3><a href="/">Home</a><a href="/sem.html">Semesters</a></div><div class="footer-links"><h3>Our Platform</h3><p>Previous Year Questions</p><p>Year Wise Papers</p><p>Engineering Resources</p></div></div><div class="copyright">© 2026 PYQ. All Rights Reserved.</div></footer>
+</body>
+</html>
