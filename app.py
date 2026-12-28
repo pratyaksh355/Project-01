@@ -18,9 +18,9 @@ def year01():
 def subjects():
     return render_template("Subject.html")
 
-@app.route("/SubjectCE01.html")
+@app.route("/subjectCE01.html")
 def subjectsCE01():
-    return render_template("SubjectCE01.html")
+    return render_template("subjectCE01.html")
 
 @app.route("/semCE.html")
 def semCE():
