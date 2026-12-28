@@ -18,9 +18,17 @@ def year01():
 def subjects():
     return render_template("Subject.html")
 
-@app.route("/sem01.html")
-def sem01():
-    return render_template("sem01.html")
+@app.route("/semCE.html")
+def semCE():
+    return render_template("semCE.html")
+
+@app.route("/yearCE.html")
+def yearCE():
+    return render_template("yearCE.html")
+
+@app.route("/SubjectCE01.html")
+def subjectsCE01():
+    return render_template("SubjectCE01.html")
 
 if __name__ == "__main__":
     app.run(debug=True)
