@@ -18,6 +18,10 @@ def year01():
 def subjects():
     return render_template("Subject.html")
 
+@app.route("/subject01.html")
+def subjects01():
+    return render_template("subject01.html")
+
 @app.route("/subjectCE01.html")
 def subjectsCE01():
     return render_template("subjectCE01.html")
