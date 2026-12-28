@@ -22,13 +22,27 @@ def subjects():
 def subjectsCE01():
     return render_template("subjectCE01.html")
 
+@app.route("/subjectECE01.html")
+def subjectsECE01():
+    return render_template("subjectECE01.html")
+
+
 @app.route("/semCE.html")
 def semCE():
     return render_template("semCE.html")
 
+@app.route("/semECE.html")
+def semECE():
+    return render_template("semECE.html")
+
+
 @app.route("/yearCE.html")
 def yearCE():
     return render_template("yearCE.html")
+
+@app.route("/yearECE.html")
+def yearECE():
+    return render_template("yearECE.html")
 
 
 if __name__ == "__main__":
