@@ -30,6 +30,11 @@ def subjectsECE01():
 def subjectsEE01():
     return render_template("subjectEE01.html")
 
+@app.route("/subjectMECH01.html")
+def subjectsMECH01():
+    return render_template("subjectMECH01.html")
+
+
 
 
 @app.route("/semCE.html")
@@ -44,6 +49,10 @@ def semECE():
 def semEE():
     return render_template("semEE.html")
 
+@app.route("/semMECH.html")
+def semMECH():
+    return render_template("semMECH.html")
+
 
 @app.route("/yearCE.html")
 def yearCE():
@@ -56,6 +65,10 @@ def yearECE():
 @app.route("/yearEE.html")
 def yearEE():
     return render_template("yearEE.html")
+
+@app.route("/yearMECH.html")
+def yearMECH():
+    return render_template("yearMECH.html")
 
 
 if __name__ == "__main__":
